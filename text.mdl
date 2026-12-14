@@ -244,23 +244,23 @@
 	|
 
 FINAL TIME  = 100
-	~	Month
+	~	Day
 	~	The final time for the simulation.
 	|
 
 INITIAL TIME  = 1
-	~	Month
+	~	Day
 	~	The initial time for the simulation.
 	|
 
 SAVEPER  = 
         TIME STEP 
-	~	Month [0,?]
+	~	Day [0,?]
 	~	The frequency with which output is stored.
 	|
 
-TIME STEP  = 1
-	~	Month [0,?]
+TIME STEP  = 0.125
+	~	Day [0,?]
 	~	The time step for the simulation.
 	|
 
@@ -387,7 +387,7 @@ $-1--1--1,0,|12||-1--1--1|-1--1--1|-1--1--1|-1--1--1|-1--1--1|96,96,91,2
 :L<%^E!@
 1:current.vdfx
 4:Time
-5:نرخ مصرف روزانه روغن
+5:موجودی روغن خانوار به ازای هر نفر
 9:current
 19:91,0
 24:1
